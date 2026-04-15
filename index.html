@@ -1,14 +1,16 @@
 <!doctype html>
 <html lang="es">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Galería Dinámica</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <header class="top">
-    <h1>Galería Dinámica</h1>
+    <h1>Galicia Dinámica</h1>
     <p class="muted">DOM + Eventos + Transiciones</p>
   </header>
 
@@ -16,9 +18,10 @@
     <section class="viewer" aria-label="Visor principal">
       <div class="frame">
         <img id="heroImg" alt="Imagen principal" />
-        <button id="likeBtn" class="like" type="button" aria-pressed="false">♡</button>
+        <button id="likeBtn" class="like" type="button" aria-pressed="false">▤</button>
       </div>
-
+      <div class="carousel" id="carousel">
+      </div>
       <div class="meta">
         <div>
           <h2 id="heroTitle">—</h2>
@@ -36,9 +39,14 @@
   </main>
 
   <footer class="bottom muted">
-    Teclas: ← → para navegar (se agrega en sesión 2)
+    <div class="controls">
+      <button id="prevBtn" class="nav" type="button">←</button>
+      <button id="playBtn" class="nav" type="button">▶</button>
+      <button id="nextBtn" class="nav" type="button">→</button>
+    </div>
   </footer>
 
   <script src="app.js"></script>
 </body>
+
 </html>
